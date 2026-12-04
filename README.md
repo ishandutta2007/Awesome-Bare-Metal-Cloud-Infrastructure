@@ -10,7 +10,7 @@
 
 <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
 <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-<a href="https://github.com/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure?style=social" alt="GitHub_Stars" /></a>
 <a href="https://github.com/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure?style=social" alt="GitHub Forks" /></a>
 <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square" alt="Contributions Welcome" /></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License: MIT" /></a>
@@ -150,7 +150,7 @@ Below is a detailed comparison of commercial Bare Metal Cloud and on-demand dedi
 
 ### Top Open-Source Repositories (Ranked by Stars)
 
-| Repository | Stars | Category | Description & Bare Metal Capabilities |
+| Repository | GitHub_Stars | Category | Description & Bare Metal Capabilities |
 |:---|:---|:---|:---|
 | **[cilium/cilium](https://github.com/cilium/cilium)** | [![Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers) | 🌐 eBPF Networking & BGP | eBPF-based networking, observability, and security for Kubernetes with native BGP control plane and bare-metal LoadBalancer IPAM. |
 | **[netbox-community/netbox](https://github.com/netbox-community/netbox)** | [![Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers) | 🗄️ DCIM & IPAM | The premier open-source Data Center Infrastructure Management (DCIM) and IP Address Management (IPAM) source of truth for racks, cables, and servers. |
@@ -199,4 +199,4 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before
 
 ## ⚖️ Disclaimer
 
-Pricing, market capitalization, and GitHub star counts are point-in-time estimates and may change. Always verify current pricing and free-tier terms directly with each provider.
+Pricing, market capitalization, and GitHub Stars_Counts are point-in-time estimates and may change. Always verify current pricing and free-tier terms directly with each provider.
