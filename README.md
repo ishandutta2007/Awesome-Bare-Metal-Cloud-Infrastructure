@@ -2,27 +2,19 @@
 
 ## Top Bare Metal Cloud Infrastructure Ecosystem
 
-
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Bare Metal Cloud Infrastructure Banner" width="100%" />
+</p>
 
 <div align="center">
 
-
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![Awesome](https://awesome.re)](https://github.com)
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+<a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure?style=social" alt="GitHub Stars" /></a>
+<a href="https://github.com/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure?style=social" alt="GitHub Forks" /></a>
+<a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contributions-Welcome-brightgreen.svg?style=flat-square" alt="Contributions Welcome" /></a>
+<a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="License: MIT" /></a>
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -151,3 +143,54 @@ Below is a detailed comparison of commercial Bare Metal Cloud and on-demand dedi
 | **[OVHcloud Bare Metal](https://ovhcloud.com)** | **~€1.5B+ Market Cap** (EPA: OVH; €1B+ annual revenue) | 🌍 Global bare metal leader offering anti-DDoS protection, vRack private networking, IPMI/KVM-over-IP, and unmetered bandwidth across Rise, Advance, and Scale lines. | AMD EPYC, Intel Xeon, Ryzen, NVIDIA GPUs, high-capacity storage servers | **~$45–$65/month** (Rise series entry Xeon/EPYC; hourly options from ~$0.15/hr) | **No permanent free tier**; occasional startup credits via **OVHcloud Startup Program** |
 
 | **[DigitalOcean (Paperspace / GPU Bare Metal)](https://digitalocean.com)** | **~$3.5B+ Market Cap** (NYSE: DOCN; $780M+ annual revenue) | 💧 Developer-friendly cloud platform offering dedicated CPU Droplets and single-tenant bare metal NVIDIA GPU nodes (via Paperspace acquisition). | Dedicated vCPU Droplets & Bare Metal NVIDIA H100/H200/A100 GPU servers | **~$42/month** (Dedicated CPU virtual instances); **~$2.99+/GPU-hour** for bare metal GPU nodes | **$200 free credit for 60 days** for new DigitalOcean accounts |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Category | Description & Bare Metal Capabilities |
+|:---|:---|:---|:---|
+| **[cilium/cilium](https://github.com/cilium/cilium)** | [![Stars](https://img.shields.io/github/stars/cilium/cilium?style=social&color=white)](https://github.com/cilium/cilium/stargazers) | 🌐 eBPF Networking & BGP | eBPF-based networking, observability, and security for Kubernetes with native BGP control plane and bare-metal LoadBalancer IPAM. |
+| **[netbox-community/netbox](https://github.com/netbox-community/netbox)** | [![Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers) | 🗄️ DCIM & IPAM | The premier open-source Data Center Infrastructure Management (DCIM) and IP Address Management (IPAM) source of truth for racks, cables, and servers. |
+| **[snipe/snipe-it](https://github.com/snipe/snipe-it)** | [![Stars](https://img.shields.io/github/stars/snipe/snipe-it?style=social&color=white)](https://github.com/snipe/snipe-it/stargazers) | 📦 Hardware Asset Management | Open-source IT asset management system for tracking physical servers, racks, warranties, and data-center hardware lifecycles. |
+| **[netbootxyz/netboot.xyz](https://github.com/netbootxyz/netboot.xyz)** | [![Stars](https://img.shields.io/github/stars/netbootxyz/netboot.xyz?style=social&color=white)](https://github.com/netbootxyz/netboot.xyz/stargazers) | 🚀 PXE / iPXE Booting | Network-based OS installer and rescue environment built on iPXE for booting Linux distros and utilities directly over the network. |
+| **[siderolabs/talos](https://github.com/siderolabs/talos)** | [![Stars](https://img.shields.io/github/stars/siderolabs/talos?style=social&color=white)](https://github.com/siderolabs/talos/stargazers) | ☸️ Immutable Kubernetes OS | Modern, API-driven, immutable Linux OS engineered specifically for running Kubernetes securely on bare metal without SSH or a shell. |
+| **[metallb/metallb](https://github.com/metallb/metallb)** | [![Stars](https://img.shields.io/github/stars/metallb/metallb?style=social&color=white)](https://github.com/metallb/metallb/stargazers) | ⚖️ Bare-Metal Load Balancer | Standard network load-balancer implementation for bare-metal Kubernetes clusters using BGP and Layer 2 ARP/NDP protocols. |
+| **[kubevirt/kubevirt](https://github.com/kubevirt/kubevirt)** | [![Stars](https://img.shields.io/github/stars/kubevirt/kubevirt?style=social&color=white)](https://github.com/kubevirt/kubevirt/stargazers) | 🖥️ K8s Virtualization | Virtualization add-on for Kubernetes enabling teams to run traditional VMs alongside containers directly on bare-metal K8s nodes. |
+| **[harvester/harvester](https://github.com/harvester/harvester)** | [![Stars](https://img.shields.io/github/stars/harvester/harvester?style=social&color=white)](https://github.com/harvester/harvester/stargazers) | 🏗️ Hyperconverged Infrastructure | Open-source HCI solution built on Kubernetes, KubeVirt, and Longhorn for managing VMs and containers on bare-metal server clusters. |
+| **[kubernetes-sigs/cluster-api](https://github.com/kubernetes-sigs/cluster-api)** | [![Stars](https://img.shields.io/github/stars/kubernetes-sigs/cluster-api?style=social&color=white)](https://github.com/kubernetes-sigs/cluster-api/stargazers) | 🔄 Declarative Cluster Lifecycle | Kubernetes sub-project providing declarative APIs to provision, upgrade, and operate multiple Kubernetes clusters on bare metal and cloud. |
+| **[theforeman/foreman](https://github.com/theforeman/foreman)** | [![Stars](https://img.shields.io/github/stars/theforeman/foreman?style=social&color=white)](https://github.com/theforeman/foreman/stargazers) | ⚙️ Server Lifecycle Management | Complete lifecycle management tool for physical and virtual servers, integrating PXE/DHCP/DNS provisioning with Puppet/Ansible/Salt. |
+| **[cobbler/cobbler](https://github.com/cobbler/cobbler)** | [![Stars](https://img.shields.io/github/stars/cobbler/cobbler?style=social&color=white)](https://github.com/cobbler/cobbler/stargazers) | 👢 Linux Provisioning Server | Classic Linux installation server that automates network-based OS provisioning via PXE, DHCP, DNS, and Kickstart/Preseed. |
+| **[ipxe/ipxe](https://github.com/ipxe/ipxe)** | [![Stars](https://img.shields.io/github/stars/ipxe/ipxe?style=social&color=white)](https://github.com/ipxe/ipxe/stargazers) | 🔌 Network Boot Firmware | Leading open-source network boot firmware supporting HTTP, iSCSI, FCoE, and wireless booting beyond legacy PXE. |
+| **[poseidon/matchbox](https://github.com/poseidon/matchbox)** | [![Stars](https://img.shields.io/github/stars/poseidon/matchbox?style=social&color=white)](https://github.com/poseidon/matchbox/stargazers) | 🔥 Immutable OS Provisioner | Lightweight network boot and provisioning service that matches bare-metal machines to profiles for Fedora CoreOS, Flatcar, and Talos. |
+| **[metal3-io/baremetal-operator](https://github.com/metal3-io/baremetal-operator)** | [![Stars](https://img.shields.io/github/stars/metal3-io/baremetal-operator?style=social&color=white)](https://github.com/metal3-io/baremetal-operator/stargazers) | 🤖 K8s Bare Metal Operator | Kubernetes-native operator (powered by Ironic) for managing physical bare-metal hosts via declarative `BareMetalHost` CRDs. |
+| **[oxidecomputer/omicron](https://github.com/oxidecomputer/omicron)** | [![Stars](https://img.shields.io/github/stars/oxidecomputer/omicron?style=social&color=white)](https://github.com/oxidecomputer/omicron/stargazers) | 🏢 Rack-Scale Cloud Control Plane | Open-source control plane powering Oxide's rack-scale, unified hardware/software on-premises cloud computer. |
+| **[openstack/ironic](https://github.com/openstack/ironic)** | [![Stars](https://img.shields.io/github/stars/openstack/ironic?style=social&color=white)](https://github.com/openstack/ironic/stargazers) | 🛠️ Bare Metal Provisioning Engine | Battle-tested OpenStack project for provisioning and managing bare-metal hardware via IPMI, Redfish, and PXE/iPXE. |
+| **[canonical/maas](https://github.com/canonical/maas)** | [![Stars](https://img.shields.io/github/stars/canonical/maas?style=social&color=white)](https://github.com/canonical/maas/stargazers) | ☁️ Metal as a Service | Canonical's bare-metal provisioning engine that turns physical data-center servers into an on-demand, cloud-like resource pool. |
+| **[tinkerbell/tinkerbell](https://github.com/tinkerbell/tinkerbell)** | [![Stars](https://img.shields.io/github/stars/tinkerbell/tinkerbell?style=social&color=white)](https://github.com/tinkerbell/tinkerbell/stargazers) | 🔔 Cloud-Native Provisioning | CNCF sandbox bare-metal provisioning engine built for automated, workflow-driven OS imaging and hardware lifecycle management. |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated list helpful, please consider giving it a ⭐ on GitHub or sharing it with your infrastructure and platform engineering teams!
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request to add new bare-metal cloud providers, open-source provisioning tools, or hardware management standards.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, market capitalization, and GitHub star counts are point-in-time estimates and may change. Always verify current pricing and free-tier terms directly with each provider.
