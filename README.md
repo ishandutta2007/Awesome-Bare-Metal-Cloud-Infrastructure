@@ -175,13 +175,19 @@ Below is a detailed comparison of commercial Bare Metal Cloud and on-demand dedi
 
 ## 📈 Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Bare-Metal-Cloud-Infrastructure&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated list helpful, please consider giving it a ⭐ on GitHub or sharing it with your infrastructure and platform engineering teams!
+Thank you for exploring **Awesome Bare Metal Cloud Infrastructure**! 🙏
+
+If you found this curated directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it
+- 🍴 **Forking** and contributing your favorite bare-metal tools or providers
+- 📢 **Sharing** it with your infrastructure, DevOps, and platform engineering teams
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
